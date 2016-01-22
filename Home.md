@@ -1,8 +1,8 @@
 ### STUDENTS: DO NOT EDIT THIS TOP PART OF THE WIKI PAGE
 
-### JOIN THE CLASS SLACK: https://spring2016-bfadtgame.slack.com
+### JOIN THE CLASS SLACK: https://spring2016-nyugamedev.slack.com
 - use your first name as your username
-- sign-up with your newschool.edu e-mail address
+- sign-up with your nyu.edu e-mail address
 - use the class Slack for all communication from now on
 - get the Slack Desktop client https://slack.com/downloads
 
