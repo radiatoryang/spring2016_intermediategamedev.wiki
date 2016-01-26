@@ -21,3 +21,8 @@
 ***
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
+
+# WEEK 1A, homework due on Thurs, Jan 28
+- bring your laptop
+- download, install, and activate Unity 5.3.1 BEFORE CLASS
+- highly recommended: bring a mouse, a cheap USB mouse is good enough, touchpads are painful
