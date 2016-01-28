@@ -27,6 +27,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - Robert
 - http://radiatoryang.itch.io/homework1
 
+- Mike
+- http://mp3997.itch.io/selfportrait
 
 
 # WEEK 1A, homework due on Thurs, Jan 28
