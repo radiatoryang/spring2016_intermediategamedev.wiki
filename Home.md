@@ -30,9 +30,9 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - add fog
 - make a custom skybox
 - add custom music (school-appropriate)
-- import a custom font (www.dafont.com)
-- compose or paste a fitting poem or lyrics (cite the author if you didn't write it)
-- static camera, no player controllers or input allowed
+- import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
+- compose or paste a fitting poem or lyrics (cite the author if you didn't write it) using UI Text objects (http://docs.unity3d.com/Manual/script-Text.html)
+- static camera ONLY! no player controllers or input allowed
 ***
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***
