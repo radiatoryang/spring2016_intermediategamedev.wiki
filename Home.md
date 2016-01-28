@@ -24,7 +24,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # WEEK 1B HOMEWORK, due Feb 2
 ### complete the worksheets / handouts from class, collaborating with a partner is OK, we'll go over it next week
-### journal 01: "the door problem", read and write a response 
+### journal 01: "the door problem", read and write a response https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-01:-The-Door-Problem
 ### make a "poetic landscape"
 - using the Unity Terrain tool, make a landscape
 - add fog
