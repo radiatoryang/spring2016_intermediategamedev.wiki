@@ -40,6 +40,9 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 - example: Robert
 - http://radiatoryang.itch.io/homework1
 
+- Erik
+- http://mopster2.itch.io/poem-in-the-dark
+
 
 
 
