@@ -22,11 +22,30 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
-# WEEK 1B, poetic landscapes
+# WEEK 1B HOMEWORK, due Feb 2
+### complete the worksheets / handouts from class, collaborating with a partner is OK, we'll go over it next week
+### journal 01: "the door problem", read and write a response 
+### make a "poetic landscape"
+- using the Unity Terrain tool, make a landscape
+- add fog
+- make a custom skybox
+- add custom music (school-appropriate)
+- import a custom font (www.dafont.com)
+- compose or paste a fitting poem or lyrics (cite the author if you didn't write it)
+- static camera, no player controllers or input allowed
+***
+UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
+***
 
-- Robert
+- example: Robert
 - http://radiatoryang.itch.io/homework1
 
+
+
+
+***
+
+***
 
 # WEEK 1A, homework due on Thurs, Jan 28
 - bring your laptop
