@@ -22,6 +22,13 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 1B, poetic landscapes
+
+- Robert
+- http://radiatoryang.itch.io/homework1
+
+
+
 # WEEK 1A, homework due on Thurs, Jan 28
 - bring your laptop
 - download, install, and activate Unity 5.3.1 BEFORE CLASS
