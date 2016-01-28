@@ -30,10 +30,6 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - Mike
 - http://mp3997.itch.io/selfportrait
 
-- Adam
-- http://ayl.itch.io/hw1-selfportrait
-
-
 # WEEK 1A, homework due on Thurs, Jan 28
 - bring your laptop
 - download, install, and activate Unity 5.3.1 BEFORE CLASS
