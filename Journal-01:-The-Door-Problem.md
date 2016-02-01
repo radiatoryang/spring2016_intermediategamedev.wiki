@@ -28,4 +28,5 @@ I'm not too surprised with any of the roles present in the post, mostly because 
 
 
 Adam: 
+
 The roles from the article were not that surprising to me. The best sounding ones to me are gameplay programmer, level designer, and project manager. The others all sound okay but if I had to choose I’d say the worst are QA testers and PR. To me game development involves multiple tasks that range from art to programming to design. In order to be a skilled game developer, one needs to be able to know the scope of a project and know exactly how much time and effort is needed for every task involved in addition to being able to succeed in these tasks. Game development is different from design in the sense that development involves combining multiple resources and jobs in detail whileas design is more about the the ideas and mechanics that relate to general game feel and direction. 
