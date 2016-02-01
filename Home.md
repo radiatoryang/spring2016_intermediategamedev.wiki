@@ -52,6 +52,9 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 - Audrey
 - http://avvids.itch.io/poetic-landscape
 
+- Calvin
+- http://vocalsin.itch.io/poetic-landscape
+
 
 ***
 
