@@ -53,7 +53,7 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 - http://avvids.itch.io/poetic-landscape
 
 - Calvin
-- http://vocalsin.itch.io/poetic-landscape
+- http://vocalsin.itch.io/poetic-landscape?secret=EczbSFIV09iU4VS4ZXM1tYFvkIA
 
 
 ***
