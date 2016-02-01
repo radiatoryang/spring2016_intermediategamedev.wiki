@@ -55,6 +55,9 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 - Calvin
 - http://vocalsin.itch.io/poetic-landscape?secret=EczbSFIV09iU4VS4ZXM1tYFvkIA
 
+- Adam
+- http://ayl.itch.io/poetic-landscape-beta?secret=E67yyGOXnQ832XTC6t0NUiB1oo
+
 
 ***
 
