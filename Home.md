@@ -67,6 +67,9 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 - Bria
 - http://b1995s.itch.io/poetic-lscape
 
+- Rick
+- http://wai_wha.itch.io/tundra
+
 ***
 
 ***
