@@ -73,7 +73,7 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 - Andrew
 - http://twillsky.itch.io/poetic-landscape-redux
 
-- Joel
+- Joel ~ Ban issue Fixed
 - https://joelforr.itch.io/poeticlandscape-stardust?secret=orvJrxQXsEizQfcfZRqvk5iEPA
 
 ***
