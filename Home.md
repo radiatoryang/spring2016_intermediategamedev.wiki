@@ -24,9 +24,9 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # WEEK 2 HOMEWORK
 
-### JOURNAL: read 10PRINT ch. 10, LINK TO JOURNAL RESPONSE PAGE IS COMING SOON
+### JOURNAL: read 10PRINT ch. 10 "INTRODUCTION" https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-02:-10PRINT-ch.-10
 
-### COMPLETE THE CODE HANDOUTS YOU GOT IN CLASS
+### COMPLETE THE CODE HANDOUTS YOU GOT IN CLASS; we will go over pg 1 on Tuesday and pg 2 on Thursday
 
 ### DEVELOP: "text adventure lab" due on Feb 9
 - follow the lab instructions, replace the text descriptions with your own
