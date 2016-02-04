@@ -24,7 +24,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # WEEK 2 HOMEWORK
 
-### JOURNAL: 
+### JOURNAL: read 10PRINT ch. 10, LINK TO JOURNAL RESPONSE PAGE IS COMING SOON
 
 ### DEVELOP: "text adventure lab" due on Feb 9
 - follow the lab instructions, replace the text descriptions with your own
