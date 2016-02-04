@@ -22,6 +22,22 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 2 HOMEWORK
+
+### JOURNAL: 
+
+### DEVELOP: "text adventure lab" due on Feb 9
+- follow the lab instructions, replace the text descriptions with your own
+- at the end of the lab, you'll be asked to mod it; add at least 1 more gate and 2 more rooms
+- example from last semester: http://dekay.itch.io/textadventure
+
+***
+add links to text adventure HTMLs below
+***
+
+
+***
+
 # WEEK 1B HOMEWORK, due Feb 2
 ### complete the worksheets / handouts from class, collaborating with a partner is OK, we'll go over it next week
 ### journal 01: "the door problem", read and write a response https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-01:-The-Door-Problem
