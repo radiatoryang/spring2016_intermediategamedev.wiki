@@ -26,6 +26,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ### JOURNAL: read 10PRINT ch. 10, LINK TO JOURNAL RESPONSE PAGE IS COMING SOON
 
+### COMPLETE THE CODE HANDOUTS YOU GOT IN CLASS
+
 ### DEVELOP: "text adventure lab" due on Feb 9
 - follow the lab instructions, replace the text descriptions with your own
 - at the end of the lab, you'll be asked to mod it; add at least 1 more gate and 2 more rooms
