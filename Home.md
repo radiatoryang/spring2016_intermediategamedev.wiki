@@ -24,6 +24,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # WEEK 2 HOMEWORK
 
+### DOWNLOAD AND INSTALL AND ACTIVATE Maya 2016 BEFORE CLASS (free 3 year license with @nyu.edu email address) http://www.autodesk.com/education/free-software/maya
+
 ### JOURNAL: read 10PRINT ch. 10 "INTRODUCTION" https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-02:-10PRINT-ch.-10
 
 ### COMPLETE THE CODE HANDOUTS YOU GOT IN CLASS; we will go over pg 1 on Tuesday and pg 2 on Thursday
