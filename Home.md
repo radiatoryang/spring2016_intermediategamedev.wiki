@@ -38,7 +38,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 add links to text adventure HTMLs below
 ***
-
+- Adam
+- http://ayl.itch.io/life-as-a-mid?secret=QMKWl0aCNA4mHf42eqnwrdiKGBI
 
 ***
 
