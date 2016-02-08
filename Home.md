@@ -44,6 +44,9 @@ add links to text adventure HTMLs below
 -Erik
 -https://mopster2.itch.io/classroom-text
 
+- Olivia
+- http://livicole.itch.io/textadventure
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
