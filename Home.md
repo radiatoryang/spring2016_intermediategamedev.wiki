@@ -41,6 +41,9 @@ add links to text adventure HTMLs below
 - Adam
 - http://ayl.itch.io/life-as-a-mid?secret=QMKWl0aCNA4mHf42eqnwrdiKGBI
 
+-Erik
+-https://mopster2.itch.io/classroom-text
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
