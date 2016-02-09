@@ -65,6 +65,9 @@ add links to text adventure HTMLs below
 - Mike
 - http://mp3997.itch.io/lunix-86-simulator
 
+- Joel
+- http://joelforr.itch.io/textadventure-roadtokek
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
