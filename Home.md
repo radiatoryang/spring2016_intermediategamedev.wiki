@@ -47,6 +47,9 @@ add links to text adventure HTMLs below
 - Olivia
 - http://livicole.itch.io/textadventure
 
+- Audrey
+- http://avvids.itch.io/text-adventure
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
