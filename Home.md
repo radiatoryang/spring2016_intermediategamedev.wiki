@@ -50,6 +50,9 @@ add links to text adventure HTMLs below
 - Audrey
 - http://avvids.itch.io/text-adventure
 
+-Calvin
+- http://vocalsin.itch.io/text-adventure?secret=Nas2ZnUE0PyQRZJ2Pf0of5CGYCY
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
