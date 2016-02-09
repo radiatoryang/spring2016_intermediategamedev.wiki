@@ -71,6 +71,9 @@ add links to text adventure HTMLs below
 -Rick
 -http://wai_wha.itch.io/today-started-and-finishes
 
+-Elijah
+-http://eveningcicada.itch.io/text-adventure
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
