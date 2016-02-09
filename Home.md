@@ -59,6 +59,9 @@ add links to text adventure HTMLs below
 - Noah
 - http://nsalaway.itch.io/text-adventure?secret=n4KgSlZxruPF2kJfaGgOd0iBps
 
+- Andrew
+- http://twillsky.itch.io/text-adventure-redux
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
