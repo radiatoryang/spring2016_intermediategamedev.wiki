@@ -68,11 +68,11 @@ add links to text adventure HTMLs below
 - Joel
 - http://joelforr.itch.io/textadventure-roadtokek
 
--Rick
--http://wai_wha.itch.io/today-started-and-finishes
+- Rick
+- http://wai_wha.itch.io/today-started-and-finishes
 
--Elijah
--http://eveningcicada.itch.io/text-adventure
+- Elijah
+- http://eveningcicada.itch.io/text-adventure
 
 ***
 
