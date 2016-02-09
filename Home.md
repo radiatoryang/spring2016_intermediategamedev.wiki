@@ -53,6 +53,9 @@ add links to text adventure HTMLs below
 -Calvin
 - http://vocalsin.itch.io/text-adventure?secret=Nas2ZnUE0PyQRZJ2Pf0of5CGYCY
 
+- Bria
+- http://b1995s.itch.io/text-adventure?secret=TVk3brHq85SH3QdOqdkqGZ62E
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
