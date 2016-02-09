@@ -62,6 +62,9 @@ add links to text adventure HTMLs below
 - Andrew
 - http://twillsky.itch.io/text-adventure-redux
 
+- Mike
+- http://mp3997.itch.io/lunix-86-simulator
+
 ***
 
 # WEEK 1B HOMEWORK, due Feb 2
