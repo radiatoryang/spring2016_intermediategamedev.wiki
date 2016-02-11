@@ -22,6 +22,27 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 3 homework, due Feb 16
+
+### finish the treasure hunt game you got in class
+- remember: TERRAIN TOOL IS BANNED
+- example from a previous student: http://q_dork.itch.io/homework-3-treasure-hunt
+
+### finish the vector math handout (both sides)
+
+### read 10PRINT ch. 15 (journal link coming soon)
+
+***
+add links to Treasure Hunt games below
+***
+
+    
+    
+      
+***
+
+***
+
 # WEEK 2 HOMEWORK
 
 ### DOWNLOAD AND INSTALL AND ACTIVATE Maya 2016 BEFORE CLASS (free 3 year license with @nyu.edu email address) http://www.autodesk.com/education/free-software/maya
