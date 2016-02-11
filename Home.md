@@ -30,7 +30,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ### finish the vector math handout (both sides)
 
-### read 10PRINT ch. 15 (journal link coming soon)
+### read 10PRINT ch. 15 (journal: https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-03:-10PRINT-ch.-15)
 
 ***
 add links to Treasure Hunt games below
