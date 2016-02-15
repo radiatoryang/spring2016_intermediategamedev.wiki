@@ -35,7 +35,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 add links to Treasure Hunt games below
 ***
-
+-Erik
+-https://mopster2.itch.io/treasure-hunting
     
     
       
