@@ -35,17 +35,20 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 add links to Treasure Hunt games below
 ***
--Erik
--https://mopster2.itch.io/treasure-hunting
+- Erik
+- https://mopster2.itch.io/treasure-hunting
 
--Calvin
--https://vocalsin.itch.io/treasure-hunt?secret=8SvhbG05RR07Udx7HNG1rAaPtYo
+- Calvin
+- https://vocalsin.itch.io/treasure-hunt?secret=8SvhbG05RR07Udx7HNG1rAaPtYo
 
--Adam
--https://ayl.itch.io/treasure-hunt-alpha?secret=xPL11evkIr9LwgBawwNpwO7t9rw
+- Adam
+- https://ayl.itch.io/treasure-hunt-alpha?secret=xPL11evkIr9LwgBawwNpwO7t9rw
 
--Audrey
--https://avvids.itch.io/treasure-hunt
+- Audrey
+- https://avvids.itch.io/treasure-hunt
+
+- Olivia
+- https://livicole.itch.io/treasurehunt
     
     
       
