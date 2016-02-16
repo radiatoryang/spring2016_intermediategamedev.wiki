@@ -22,6 +22,28 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# week 4 homework / lab: (due Feb 23)
+
+### LEARN 2 GIT: use SourceTree to put your project folder on GitHub (we will learn how to do this in lab)
+
+### read 10PRINT ch. 25, do the journal (link TBA)
+
+### develop: make a Rube Goldberg machine
+- at least 7 phases / stages (20 dominos != 20 stages... 20 dominos = 1 stage, a ball on a ramp = 1 stage, etc.)
+- you need to model at least 2 objects in Maya and physically simulate them with Mesh Colliders (e.g. ramp, gears, cup) http://docs.unity3d.com/Manual/class-MeshCollider.html
+- let us press [SPACE] to trigger the machine (you'll need to use code; maybe it moves a door out of the way, or disable a platform to let a ball drop down, etc.)
+- no default Unity colors
+- add school appropriate music (Ok Go is banned)
+
+***
+add links to rube goldbergs WebGL players *AND* your GitHub repo below
+***
+
+   
+
+***
+***
+
 # WEEK 3 homework, due Feb 16
 
 ### finish the treasure hunt game you got in class
