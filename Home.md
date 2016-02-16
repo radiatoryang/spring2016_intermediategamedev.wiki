@@ -37,6 +37,9 @@ add links to Treasure Hunt games below
 ***
 -Erik
 -https://mopster2.itch.io/treasure-hunting
+
+-Calvin
+-https://vocalsin.itch.io/treasure-hunt?secret=8SvhbG05RR07Udx7HNG1rAaPtYo
     
     
       
