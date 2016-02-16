@@ -50,6 +50,8 @@ add links to Treasure Hunt games below
 - Olivia
 - https://livicole.itch.io/treasurehunt
     
+- Noah 
+- https://nsalaway.itch.io/treasure-hunt?secret=JxXK86NdwSPS7qPZcWHeWV66L4
     
       
 ***
