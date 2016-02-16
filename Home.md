@@ -40,6 +40,9 @@ add links to Treasure Hunt games below
 
 -Calvin
 -https://vocalsin.itch.io/treasure-hunt?secret=8SvhbG05RR07Udx7HNG1rAaPtYo
+
+-Adam
+-https://ayl.itch.io/treasure-hunt-alpha?secret=xPL11evkIr9LwgBawwNpwO7t9rw
     
     
       
