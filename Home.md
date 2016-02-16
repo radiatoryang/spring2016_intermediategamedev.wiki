@@ -61,6 +61,9 @@ add links to Treasure Hunt games below
 
 - Joel
 - https://joelforr.itch.io/treasure-hunt
+
+- Rick
+- https://wai_wha.itch.io/fat-man-inner-tube-treasure-hunt
     
       
 ***
