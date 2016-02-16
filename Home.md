@@ -43,6 +43,9 @@ add links to Treasure Hunt games below
 
 -Adam
 -https://ayl.itch.io/treasure-hunt-alpha?secret=xPL11evkIr9LwgBawwNpwO7t9rw
+
+-Audrey
+-https://avvids.itch.io/treasure-hunt
     
     
       
