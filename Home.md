@@ -52,6 +52,9 @@ add links to Treasure Hunt games below
     
 - Noah 
 - https://nsalaway.itch.io/treasure-hunt?secret=JxXK86NdwSPS7qPZcWHeWV66L4
+
+- Andrew
+- https://twillsky.itch.io/treasure-hunt-redux
     
       
 ***
