@@ -58,6 +58,9 @@ add links to Treasure Hunt games below
 
 - Mike
 - https://mp3997.itch.io/space-rescue
+
+- Joel
+- https://joelforr.itch.io/treasure-hunt
     
       
 ***
