@@ -64,7 +64,9 @@ add links to Treasure Hunt games below
 
 - Rick
 - https://wai_wha.itch.io/fat-man-inner-tube-treasure-hunt
-    
+
+- Elijah
+- https://eveningcicada.itch.io/treasure-hunt
       
 ***
 
