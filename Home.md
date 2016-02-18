@@ -26,7 +26,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ### LEARN 2 GIT: use SourceTree to put your project folder on GitHub (we will learn how to do this in lab) https://www.sourcetreeapp.com/
 
-### read 10PRINT ch. 25, do the journal (link TBA)
+### read 10PRINT ch. 25, do the journal (https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-04:-10PRINT-ch.-25)
 
 ### develop: make a Rube Goldberg machine
 - at least 7 phases / stages (20 dominos != 20 stages... 20 dominos = 1 stage, a ball on a ramp = 1 stage, etc.)
