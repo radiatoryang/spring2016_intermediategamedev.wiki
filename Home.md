@@ -24,7 +24,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # week 4 homework / lab: (due Feb 23)
 
-### LEARN 2 GIT: use SourceTree to put your project folder on GitHub (we will learn how to do this in lab)
+### LEARN 2 GIT: use SourceTree to put your project folder on GitHub (we will learn how to do this in lab) https://www.sourcetreeapp.com/
 
 ### read 10PRINT ch. 25, do the journal (link TBA)
 
