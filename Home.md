@@ -33,6 +33,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - you need to model at least 2 objects in Maya and physically simulate them with Mesh Colliders (e.g. ramp, gears, cup) http://docs.unity3d.com/Manual/class-MeshCollider.html
 - let us press [SPACE] to trigger the machine (you'll need to use code; maybe it moves a door out of the way, or disable a platform to let a ball drop down, etc.)
 - no default Unity colors
+- camera: can be stationary and zoomed out to see the whole thing, or parented to a physics object (build a ramp / track for the camera to follow?...)
 - add school appropriate music (Ok Go is banned)
 
 ***
