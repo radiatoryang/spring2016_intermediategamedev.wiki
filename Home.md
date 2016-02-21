@@ -40,6 +40,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to rube goldbergs WebGL players *AND* your GitHub repo below
 ***
 
+- Elijah
+> https://eveningcicada.itch.io/week04-rube-goldberg-machine
    
 
 ***
