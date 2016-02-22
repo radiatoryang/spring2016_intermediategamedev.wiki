@@ -43,6 +43,10 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 - Elijah
 - https://eveningcicada.itch.io/week04-rube-goldberg-machine
 - https://github.com/eveningcicada/RubeGoldberg_Project
+
+- Audrey
+- https://avvids.itch.io/rube-goldberg-machine
+- https://github.com/avv236/gamedevwk4
    
 
 ***
