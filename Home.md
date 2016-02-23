@@ -69,6 +69,7 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 - https://github.com/AdamYLiang/intermediateGD_HW4
 
 - Joel
+- https://joelforr.itch.io/simple-hole-in-one
 - https://github.com/Joelforr/GameDev_Week04
 
 - Andrew (bugged build)
