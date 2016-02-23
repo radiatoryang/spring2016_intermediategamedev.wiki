@@ -32,3 +32,7 @@ add journals below here
 > A good port of any game has to maintain the same quality that the original game held. The more important features are game feel and usability. A good or bad port can be easily differentiated by how the UI has translated between machines. (Console to PC) 
 > The Apple II port of 10print needed to use a random number between 0 and 2, and also had to multiply by 45 and 47 to port it properly, else incorrect characters would appear. 
 > Esoteric programming languages are non-standard, and usually considered quirky and not as widely used. In general, people make these languages with a certain goal in mind of what they what the coding language to do not considered standard in the industry.
+
+- Audrey
+> 
+A “good” port is one that remains faithful to the meaning and the interests of the original, especially if any changes are made to usability, interface, aesthetic, etc. to suit the new system. This does not necessarily mean trying to “improve” the core of the original, however. Like the Apple II, the TRS-80 Color Computer’s port of 10PRINT uses ASCII characters 47 and 92, in addition the changing of RND(1) to RND(0). This was done because RND(0) allows for a floating point between 0 and 1 to be chosen, as opposed to BASIC’s RND(1) which is less intuitive and non-random as it will only ever choose 1. An esoteric language, or “weird” language, is called so because they stray from the conventional programming styles and syntax in the name of exploring a new aesthetic and testing the limits of programming design.
