@@ -27,3 +27,8 @@ add journals below here
 > In order to make a successful port in game development, one has to keep in mind certain qualities. Some of the most important features that should be kept in a port are game feel, mechanics, and aesthetic. If these qualities are kept consistent with the original, then the port will be good since it will be able to capture what the original game had. 
 > In the Apple II port of 10print, they changed the math functions of the code because the values were different. Now the random number has to be between 0 and 2 and then it has to multiply by 45 and add 47 in order to get the correct character to show up.
 > An esoteric programming language is a language that is considered somewhat "weird" because people create them with their own aesthetic. This results in using unique syntax and coding styles so that it can appeal to the author and certain users.  
+
+- Calvin
+> A good port of any game has to maintain the same quality that the original game held. The more important features are game feel and usability. A good or bad port can be easily differentiated by how the UI has translated between machines. (Console to PC) 
+> The Apple II port of 10print needed to use a random number between 0 and 2, and also had to multiply by 45 and 47 to port it properly, else incorrect characters would appear. 
+> Esoteric programming languages are non-standard, and usually considered quirky and not as widely used. In general, people make these languages with a certain goal in mind of what they what the coding language to do not considered standard in the industry.
