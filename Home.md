@@ -70,6 +70,9 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 
 - Joel
 - https://github.com/Joelforr/GameDev_Week04
+
+- Andrew (bugged build)
+- https://twillsky.itch.io/rube-goldberg-redux?secret=syRxRFdtKMPegzL4bpmSXspG9AA
    
 
 ***
