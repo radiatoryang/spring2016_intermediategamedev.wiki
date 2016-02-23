@@ -55,6 +55,10 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 - Noah
 - https://nsalaway.itch.io/rube-goldberg?secret=umkC9rXw9O5YkXbbGslLPfwmk
 - https://github.com/nsalaway/NS-Rube-Goldberg
+
+-Erik
+-https://mopster2.itch.io/rube-goldy-machine
+-https://github.com/mopster2/GameDEV/
    
 
 ***
