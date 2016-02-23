@@ -78,6 +78,9 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 - Mike (bugged build)
 - https://mp3997.itch.io/rube-goldberg-machine?secret=bUCZgjT6HSLhCZhANDvhcD4U
 - https://github.com/michael21115/Spring2016_IntGameDev_RubeGoldberg.git
+
+- Rick
+- https://wai_wha.itch.io/rube-goldberg
    
 
 ***
