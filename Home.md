@@ -47,6 +47,10 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 - Audrey
 - https://avvids.itch.io/rube-goldberg-machine
 - https://github.com/avv236/gamedevwk4
+
+- Olivia
+- https://livicole.itch.io/goldbergmachine
+- https://github.com/livicole/GameDevWeek4.git
    
 
 ***
