@@ -59,6 +59,10 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 -Erik
  -https://mopster2.itch.io/rube-goldy-machine
  -https://github.com/mopster2/GameDEV/
+
+- Calvin
+- https://vocalsin.itch.io/rube-goldberg-machine?secret=o8WiJMCc2Q1RisnLlrdAxFmg00
+- https://github.com/CalvinSoHK/RubeGoldberg
    
 
 ***
