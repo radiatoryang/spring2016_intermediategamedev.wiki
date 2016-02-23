@@ -22,6 +22,42 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# MIDTERM PROJECT
+
+### make a short small autobiographical game (due in 2 weeks)
+- going in the subway, childhood, etc. (SCHOOL-APPROPRIATE)
+- do NOT pull all-nighters do this, you should sleep, crunch is bad and crunch is avoidable
+
+### midterm requirements:
+- 2-5 minutes long at most
+- no terrain tool, terrain tool is banned
+- character-based (first person or third person)
+- you must model at least 1 character and 1 environment/gameobject/powerup in Maya (no character animation)
+- code at least 1 "mechanic" other than walking (picking things up, throwing things, pressing buttons)
+- project folder must be on GitHub
+
+### deliverable: due the Monday of spring break
+- WebGL player (publicly accessible)
+- GitHub repo
+- "public release": share to Facebook, send it to your friends / family, make Frank Lantz play it
+- 3 paragraph writeup: (1) description of your game, (2) development story / log / process, (3) how your public debut playtest went
+
+# due on Thursday, Feb 25:
+- you are forbidden from working in Unity yet! JUST THINK ABOUT IT FIRST, FOR ONCE IN YOUR LIFE
+- brainstorm your game idea
+- be able to answer these questions:
+(1) who are we controlling in the game
+(2) what do we do in the game
+(3) how does the game end
+
+### on Thursday lab:
+- we will put together a development plan
+- start prototyping our midterm project games
+
+***
+
+***
+
 # week 4 homework / lab: (due Feb 23)
 
 ### LEARN 2 GIT: use SourceTree to put your project folder on GitHub (we will learn how to do this in lab) https://www.sourcetreeapp.com/
