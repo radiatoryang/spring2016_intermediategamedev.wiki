@@ -1,16 +1,6 @@
-### STUDENTS: DO NOT EDIT THIS TOP PART OF THE WIKI PAGE
+### STUDENTS: DO NOT EDIT THIS PART OF THE PAGE
 
 ### JOIN THE CLASS SLACK: https://spring2016-nyugamedev.slack.com
-- use your first name as your username
-- sign-up with your nyu.edu e-mail address
-- use the class Slack for all communication from now on
-- get the Slack Desktop client https://slack.com/downloads
-
-### DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
-- http://unity3d.com/get-unity
-- we will be using MonoDevelop in class; if you have never coded before, please use MonoDevelop so you can follow along
-- VERY IMPORTANT: WHEN INSTALLING UNITY, MAKE SURE YOU ALSO INSTALL PLATFORM SUPPORT FOR: Windows, Mac OSX, WebGL
-- SERIOUSLY, CHECK THOSE BOXES WHEN YOU INSTALL IT
 
 ### HOW TO EXPORT WEBGL AND TURN IN HOMEWORK
 1. in Unity, switch to WebGL build target, and click "Build" (if WebGL is not enabled, re-install Unity and make sure to also install the WebGL module during installation)
@@ -22,13 +12,18 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
-# MIDTERM PROJECT
+# WEEK 5: START MIDTERM PROJECT
 
-### make a short small autobiographical game (due in 2 weeks)
+### goal: have something to test in Unity! first prototype due on Feb 1
+- player input should be working
+- you should attempt to prototype/code your "unique mechanic / interaction"... what problems are you having?
+- do some work in Maya
+
+### midterm: make a short small autobiographical game
 - going in the subway, childhood, etc. (SCHOOL-APPROPRIATE)
 - do NOT pull all-nighters do this, you should sleep, crunch is bad and crunch is avoidable
 
-### midterm requirements:
+### midterm technical requirements:
 - 2-5 minutes long at most
 - no terrain tool, terrain tool is banned
 - character-based (first person or third person)
@@ -36,23 +31,23 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - code at least 1 "mechanic" other than walking (picking things up, throwing things, pressing buttons)
 - project folder must be on GitHub
 
-### deliverable: due the Monday of spring break
+### deliverable: due the Monday of spring break (march 14)
 - WebGL player (publicly accessible)
 - GitHub repo
 - "public release": share to Facebook, send it to your friends / family, make Frank Lantz play it
 - 3 paragraph writeup: (1) description of your game, (2) development story / log / process, (3) how your public debut playtest went
 
-# due on Thursday, Feb 25:
-- you are forbidden from working in Unity yet! JUST THINK ABOUT IT FIRST, FOR ONCE IN YOUR LIFE
-- brainstorm your game idea
-- be able to answer these questions:
-(1) who are we controlling in the game
-(2) what do we do in the game
-(3) how does the game end
+***
+add links to midterm prototype WebGL players and GitHub repos below
+***
 
-### on Thursday lab:
-- we will put together a development plan
-- start prototyping our midterm project games
+   
+
+   
+
+    
+
+
 
 ***
 
