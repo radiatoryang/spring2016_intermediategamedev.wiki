@@ -119,6 +119,11 @@ add links to rube goldbergs WebGL players *AND* your GitHub repo below
 
 - Rick
 - https://wai_wha.itch.io/rube-goldberg
+
+Bria
+((unity version works fine; website version totally buggy))
+https://b1995s.itch.io/rgb-machine?secret=E67Y8vW2k5PKBbjN2e2tvqwLpkM
+https://github.com/bs2610/RBG.git
    
 
 ***
