@@ -70,6 +70,10 @@ Audrey
 Adam
 >
 > https://github.com/AdamYLiang/adamsmovinggame
+
+Olivia
+> https://livicole.itch.io/midtermproto
+> https://github.com/livicole/GameDevMidterm.git
     
 
 
