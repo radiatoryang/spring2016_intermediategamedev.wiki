@@ -56,7 +56,7 @@ Erik
 Noah
 > https://nsalaway.itch.io/cooking-game?secret=sDH7CYJFfd5FdmNKSMqDlqvcKe4
 >
-> 
+> https://github.com/nsalaway/MidtermCookingGame
 
 Calvin
 > https://vocalsin.itch.io/snowboard-prototype?secret=XAmWQGPtybZ0Tkwstvo3bnUo
