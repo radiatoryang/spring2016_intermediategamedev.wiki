@@ -68,7 +68,7 @@ Audrey
 > https://github.com/avv236/gamedevwkmidterm
 
 Adam
->
+> Computer not building, will have it up once I resolve issues
 > https://github.com/AdamYLiang/adamsmovinggame
 
 Olivia
