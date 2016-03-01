@@ -76,8 +76,11 @@ Olivia
 >
 > https://github.com/livicole/GameDevMidterm.git
     
+Bria
 
+https://github.com/bs2610/MidtermSoFar.git
 
+https://b1995s.itch.io/midterm-progress?secret=aQTATiihfUiz7vVI0KvlXgMZKVM
 
 ***
 
