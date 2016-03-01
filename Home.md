@@ -41,7 +41,9 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to midterm prototype WebGL players and GitHub repos below
 ***
 
-   
+Elijah
+> https://eveningcicada.itch.io/lets-skate-test
+> https://github.com/eveningcicada/MidtermProject   
 
    
 
