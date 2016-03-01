@@ -44,7 +44,13 @@ add links to midterm prototype WebGL players and GitHub repos below
 Elijah
 > https://eveningcicada.itch.io/lets-skate-test
 >
-> https://github.com/eveningcicada/MidtermProject   
+> https://github.com/eveningcicada/MidtermProject  
+
+
+Erik
+>
+>
+> https://github.com/mopster2/GameDEV 
 
    
 
