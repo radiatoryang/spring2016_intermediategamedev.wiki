@@ -66,6 +66,10 @@ Audrey
 > https://avvids.itch.io/midterm?secret=Iv5EEtom5jpy2Onw3a7oqI8Oo
 >
 > https://github.com/avv236/gamedevwkmidterm
+
+Adam
+>
+> https://github.com/AdamYLiang/adamsmovinggame
     
 
 
