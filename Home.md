@@ -12,6 +12,14 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 6: FINISH MIDTERM PROJECT
+### tuesday, 3/8: have an "Alpha" of your game to playtest ("alpha" = playable "technically-complete", buggy)
+### thursday, 3/10: short presentation / demo, last day before spring break
+### tuesday, 3/15: midterm project deliverable due
+
+***
+***
+
 # WEEK 5: START MIDTERM PROJECT
 
 ### goal: have something to test in Unity! first prototype due on Feb 1
