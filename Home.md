@@ -76,7 +76,8 @@ Audrey
 > https://github.com/avv236/gamedevwkmidterm
 
 Adam
-> Computer not building, will have it up once I resolve issues
+> https://ayl.itch.io/moving-game-prototype?secret=rDRDZmC4nkEZcE1zNeC5aqhc6vM
+>
 > https://github.com/AdamYLiang/adamsmovinggame
 
 Olivia
