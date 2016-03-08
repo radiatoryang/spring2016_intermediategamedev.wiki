@@ -17,6 +17,13 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ### thursday, 3/10: short presentation / demo, last day before spring break
 ### tuesday, 3/15: midterm project deliverable due
 
+## deliverable: due March 15
+- WebGL player (publicly accessible)
+- GitHub repo
+- "public release": share to Facebook, send it to your friends / family, make Frank Lantz play it
+- 3 paragraph writeup: (1) description of your game, (2) development story / log / process, (3) how your public debut playtest went
+
+
 ***
 ***
 
