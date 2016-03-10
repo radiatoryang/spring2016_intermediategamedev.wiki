@@ -1,5 +1,7 @@
 ### you will be making something kind of like what Vlambeer did for "Nuclear Throne"... read this: http://www.vlambeer.com/2013/04/02/random-level-generation-in-wasteland-kings/
 
+![](http://www.vlambeer.com/wp-content/uploads/2013/04/level3.gif)
+
 ***
 
 # STEP 1) make simple tile modules in Maya
