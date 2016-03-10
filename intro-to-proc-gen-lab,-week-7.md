@@ -10,7 +10,7 @@ Make sure you model on the grid so that objects align perfectly.
 - Hold [D] to edit a pivot point. Go to Modify >> Center Pivot to center the pivot.
 
 ### Make a floor module (5x1x5 flat cube)
-- place pivot point at center of top face.
+- place pivot point at center of top face. (how? that's an exercise left to the reader)
 
 # STEP 2) make modules into prefabs in Unity
 
