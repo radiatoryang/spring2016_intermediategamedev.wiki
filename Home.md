@@ -12,6 +12,21 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
+
+## deliverable due March 15, TURN IN MIDTERMS HERE https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-07:-midterm-deliverables
+
+## proc gen lab due March 22: https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/intro-to-proc-gen-lab,-week-7
+
+***
+add links to WebGL proc gen tech demos + GitHub repos below
+***
+
+
+
+
+***
+
 # WEEK 6: FINISH MIDTERM PROJECT
 ### tuesday, 3/8: have an "Alpha" of your game to playtest ("alpha" = playable "technically-complete", buggy)
 ### thursday, 3/10: short presentation / demo, last day before spring break
