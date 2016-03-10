@@ -4,17 +4,14 @@
 
 ***
 
-# STEP 1) make simple tile modules in Maya
-Make sure you model on the grid so that objects align perfectly. 
-- Hold [X] before moving a vertex / etc. to constrain to grid increments. 
-- Hold [D] to edit a pivot point. Go to Modify >> Center Pivot to center the pivot.
+# STEP 1) make a simple floor tile mesh in Maya
 
 ### Make a floor module (5x1x5 flat cube)
-- place pivot point at center of top face. (how? that's an exercise left to the reader)
+- place pivot in the center of the flat floor cube (hint: use Modify > Center Pivot)
 
 # STEP 2) make modules into prefabs in Unity
 
-Drag the floor object into a scene, then make it into a prefab by dragging it into the Project tab. The object names should now appear in blue in the Hierarchy tab.
+Drag the floor object into a scene, then make it into a prefab by dragging it into the Project tab. The object names should now appear in blue in the Hierarchy tab. Prefabs are GameObjects that live outside of scenes.
 
 # STEP 3) make a new script called "Pathmaker.cs", and translate this pseudocode into C# code:
 
