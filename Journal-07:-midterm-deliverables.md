@@ -23,7 +23,7 @@ write 300 words TOTAL that TELL THE STORY OF YOUR GAME
 
 
 ***
-add your post-partum below, DO NOT FORGET YOUR NAME!
+# add your post-partum below, DO NOT FORGET YOUR NAME!
 ***
     
    
