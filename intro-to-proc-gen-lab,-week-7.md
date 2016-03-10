@@ -4,7 +4,7 @@
 
 ***
 
-# STEP 1) make a simple floor tile mesh in Maya
+# STEP 1) make a simple floor tile mesh "placeholder" in Maya
 
 ### Make a floor module (5x1x5 flat cube)
 - place pivot in the center of the flat floor cube (hint: use Modify > Center Pivot)
@@ -48,6 +48,6 @@ Else:
 # STEP 5) art pass, usability pass
 - move the game camera to a position high in the world, and then point it down, so we can see your world
 - CHANGE THE DEFAULT UNITY COLORS
-- add more detail to your original floorTile model in Maya
+- add more detail to your original floorTile model in Maya -- or, let it randomly pick one of 3 different floorTile models, etc.
 - add a simple in-game restart button, let us press [R] to reload the scene and see a new level
 - with UI Text, name your proc generation system ("AwesomeGen", "RobertGen", etc.) and display text that tells us we can press [R]
