@@ -1,4 +1,12 @@
-# JOURNAL 7: midterm post-partum
+# JOURNAL 7: midterm deliverables
+
+do ALL THREE (3) STEPS
+
+## step 1 - link me to midterm project WebGL player, link to midterm project github repo
+
+## step 2 - release your game, over facebook or e-mail it to your parents or whatever you like, just SOMEONE outside of this class and/or department
+
+## step 3 - write your post-partum
 
 in software development, it is common to write a "postmortem" -- a report on the project after you finish it, and it is "dead" ("mortem")... but in games, releasing your project is actually just the first step, so really the development process is more like pregnancy and giving birth to something -- so our reports will be called "post-partums"
 
