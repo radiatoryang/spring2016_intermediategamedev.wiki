@@ -25,6 +25,9 @@ write 300 words TOTAL that TELL THE STORY OF YOUR GAME
 ***
 # add your deliverables (links + postpartum) below, DO NOT FORGET YOUR NAME!
 ***
-    
+  Adam
+- Game: https://ayl.itch.io/the-great-move
+- Github: https://github.com/AdamYLiang/adamsmovinggame
+- Postpartum: https://docs.google.com/document/d/15WPl3LdqJdD_wT70NS5qqcDDvEALF2zORQ9Ab3AjWCA/pub
    
     
