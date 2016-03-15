@@ -75,6 +75,7 @@ The initial concept hadn't changed much from my first idea- I wanted to recreate
 
 Calvin
 > https://github.com/CalvinSoHK/SnowboardProject
+
 > https://vocalsin.itch.io/snowboard-adventure?secret=X2KMva7jpTGItd6Dkke5dTtt9pQ
 
 > 	In Snowboard Adventure, you get to play the role of a rude boy who hates all those incompetent skiers on the slope. The goal of the game is to reach the bottom of the slope getting as many points as they can by running into those red kids as well as bouncing off of rocks. The game ends when you finish your run of the slope, at the bottom.
