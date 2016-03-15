@@ -81,3 +81,8 @@ Calvin
 > 	In Snowboard Adventure, you get to play the role of a rude boy who hates all those incompetent skiers on the slope. The goal of the game is to reach the bottom of the slope getting as many points as they can by running into those red kids as well as bouncing off of rocks. The game ends when you finish your run of the slope, at the bottom.
 This is based loosely off of my experience when I was initially learning to snowboard, and all the kids on the slope who were struggling to learn to ski. I wasn’t adept enough to feel comfortable with the kids on the slope and hitting the kids would have made my life much easier. I initially wanted to avoid any sort of jumping mechanics since it seemed to be very difficult to implement, but then I felt that just going down a slope hitting kids felt a little empty, and added in the rocks and jumping for more variety. Creating the carving motion one does in the side of a slope was very difficult, and if possible I would have liked to work on it more to get it to feel much better. In the end, it feels okay, but sometimes it definitely feels a bit off, like when it slides a bit too much.
 I had some of my friends from high school play the game, and many expressed confusion about which direction to go, especially when they accidentally spun themselves into facing uphill. Many of them found the kids a little ridiculous but that was what I wanted. I fixed the directional issue by adding text at the top, warning the player if they were attempting to go uphill instead of downhill.
+
+Mike
+- Itch.io - https://mp3997.itch.io/spoon-theory
+- Github Repo - https://github.com/michael21115/SpoonTheory_Spring2016IntGameDevMidterm
+- Postmortem - https://www.dropbox.com/s/apjkgtaikys411c/PostMortem_SpoonTheory.odt?dl=0
