@@ -42,6 +42,7 @@ I released the game on Facebook and had a number of people around the games depa
 - Erik
 - https://github.com/mopster2/GameDEV/commits/master
 - https://mopster2.itch.io/midterm-beta
+> My game is about one of the funniest and strangest experiences I have through the year, the times I go to visit my mom’s class at her elementary school. The game is going around to each student and hearing their strange or mundane questions and picking out the answer you most want to use. Development had three stages. First was the base programming and mechanics, setting up a system I enjoyed to allow for many questions and answers while allowing for minimal differences in code.  The second phase came with modeling and introducing new objects that forced changes to be made in the code to adapt to the non-unity original creations. Finally my least favorite stage was build cycling where I put out build to see their issues which were dominantly canvas and text based. Finally my release was well received by the class it was about. All the students had fun with the questions answers and responses, the wackier the better. They wanted more models in the game, and I wish I had been more comfortable with modeling to comply but at the late point in production that they saw it combined with my inexperience with modeling led to not many changes being made there. 
 
 
 Olivia
