@@ -45,7 +45,7 @@ I released the game on Facebook and had a number of people around the games depa
 
 
 Olivia
-- https://livicole.itch.io/wheres-my-phone
+- https://livicole.itch.io/wheres-my-phone (only playable in Mozilla Firefox)
 - https://github.com/livicole/GameDevMidterm.git
 
 > My game is about an event that happens all too often in my life - losing your phone in your messy room. In it, the player is receiving a phone call and must sift through the multitude of objects in her bedroom to find the phone before the ringing stops. The player wins if they find it before 30 seconds is up.
