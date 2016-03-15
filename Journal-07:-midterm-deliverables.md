@@ -42,4 +42,11 @@ I released the game on Facebook and had a number of people around the games depa
 - Erik
 - https://github.com/mopster2/GameDEV/commits/master
 - https://mopster2.itch.io/midterm-beta
->
+
+
+Olivia
+- https://livicole.itch.io/wheres-my-phone
+- https://github.com/livicole/GameDevMidterm.git
+> My game is about an event that happens all too often in my life - losing your phone in your messy room. In it, the player is receiving a phone call and must sift through the multitude of objects in her bedroom to find the phone before the ringing stops. The player wins if they find it before 30 seconds is up.
+I didn’t stray far from my initial concept, which I am proud of since I tend to overscope and always have to change a million things. I knew I wanted to make a physics-based game about finding your phone in a messy room, and that’s exactly what I ended up with. Some of the difficulties I faced were getting the “pick up” mechanic to feel smooth, as well as modeling all the objects I wanted to fill the bedroom with. I’m not quite used to 3D modeling, so even simple objects tend to take me a long time. I tried to keep my scope small though, and made a list of a few simple shaped objects I would be able to model quickly and just changed the colors and sizes of each throughout the room, rather than creating dozens of various models. Getting the pick up mechanic to work properly didn’t take long with the help of my Professor (Robert Yang), who suggested some simple code tweaks. The biggest issue I had, however, was getting my game to play on webGL since there were many bugs in the application that were breaking my game. In the end I was unable to publish my game via webGL.
+I sent my game to a few friends and family members and overall the feedback was great. While I ended up making some fine-tune adjustments to the amount of objects in the room and the timer amount based on feedback, everyone really enjoyed the chaos of the game, the ability to throw objects around and the aesthetic design of the room. Most played the game several times to see how often they could win.
