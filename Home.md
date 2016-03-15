@@ -115,6 +115,8 @@ https://b1995s.itch.io/midterm-progress?secret=aQTATiihfUiz7vVI0KvlXgMZKVM
 
 Rick
 > https://wai_wha.itch.io/only-party?secret=OBdi2ksigcYsQGL4XUDWkv5PuIs
+> 
+> https://github.com/waiwha/ONLY-PARTY
 
 ***
 
