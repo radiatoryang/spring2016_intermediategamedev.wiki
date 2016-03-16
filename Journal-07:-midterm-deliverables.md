@@ -88,3 +88,10 @@ Mike
 - Itch.io - https://mp3997.itch.io/spoon-theory
 - Github Repo - https://github.com/michael21115/SpoonTheory_Spring2016IntGameDevMidterm
 - Post-partum - https://www.dropbox.com/s/rfp4i4pis0oi8xw/Postpartum_SpoonTheory.odt?dl=0
+
+Noah
+- https://nsalaway.itch.io/coo
+- https://github.com/nsalaway/MidtermCookingGame
+- My game is a cooking game where, in order to win, the player must put each of the given recipe’s required ingredients in the pot. There are invalid ingredients and objects in the kitchen that are rejected by the pot, or can be thrown over the wall into a neighbor’s kitchen.
+The game pretty much panned out as expected, but almost all of the “extra” features were not able to be added due to time constraints. Some of these features included: chopping ingredients, pouring pasta/liquid out of their respective containers, changing background music on a radio, variable recipes to complete. Most of my time went into modeling objects in Maya. Unfortunately I am not very experienced with Maya so each object took quite a while to model and, thus, I wasn’t able to model as many objects as I initially intended. Most of the time spent coding went into making the object picking up/dropping mechanic feel good. At first, while it worked, it was extremely messy and objects spastically rotated and flew in random directions when released. Finally, I added sound effects. I added a bubbling sound for correct ingredients, and I had a friend make some disgusted noises for incorrect ingredients. Additionally, since I have an open kitchen model, I decided to add some sound effects for when objects are thrown over the walls.
+	I conducted in-person playtesting with a small group of people, most of whom had no or minimal experience with WASD movement and mouse-look. Even so, everyone enjoyed the game. Some people went straight for the ingredients and made the recipe right away. Others goofed around in the kitchen throwing random objects into the pot and throwing a barrage of strawberries over the wall. Overall, everyone had a great time fooling around with the physics and objects in the scene.
