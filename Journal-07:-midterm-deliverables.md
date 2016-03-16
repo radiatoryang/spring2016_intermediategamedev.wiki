@@ -97,7 +97,7 @@ The game pretty much panned out as expected, but almost all of the “extra” f
 	I conducted in-person playtesting with a small group of people, most of whom had no or minimal experience with WASD movement and mouse-look. Even so, everyone enjoyed the game. Some people went straight for the ingredients and made the recipe right away. Others goofed around in the kitchen throwing random objects into the pot and throwing a barrage of strawberries over the wall. Overall, everyone had a great time fooling around with the physics and objects in the scene.
 
 Joel
--https://joelforr.itch.io/catch-the-bus
+- https://joelforr.itch.io/catch-the-bus
 
 
 Bria
