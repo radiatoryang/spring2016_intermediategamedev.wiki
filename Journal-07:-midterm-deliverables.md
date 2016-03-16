@@ -101,7 +101,9 @@ Joel
 
 
 Bria
+
 -https://b1995s.itch.io/midterm-project
+
 -https://github.com/bs2610/MidtermRepos
 
 Birthday Party Breakout is a game about escaping a birthday party before it's too late. Originally, it began as a game about my experiences growing up in an apartment complex and being the brattiest kid around. It was to be a game about throwing things at other kids in order to make them play with you, or else knocking them down without a care. This slowly changed as I introduced the actual characters to a space that was much too big and vast. At the same time, concealing the open horizon became a sort of obsession, as it became distracting and, in my opinion, took the player out of the experience. 
