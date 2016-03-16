@@ -98,3 +98,13 @@ The game pretty much panned out as expected, but almost all of the “extra” f
 
 Joel
 -https://joelforr.itch.io/catch-the-bus
+
+
+Bria
+-https://b1995s.itch.io/midterm-project
+-https://github.com/bs2610/MidtermRepos
+
+Birthday Party Breakout is a game about escaping a birthday party before it's too late. Originally, it began as a game about my experiences growing up in an apartment complex and being the brattiest kid around. It was to be a game about throwing things at other kids in order to make them play with you, or else knocking them down without a care. This slowly changed as I introduced the actual characters to a space that was much too big and vast. At the same time, concealing the open horizon became a sort of obsession, as it became distracting and, in my opinion, took the player out of the experience. 
+The decision to change this to a game about escaping a lame birthday party was a solution to the space issue. I wanted a sort of crowded and tense space that things could be bounced off of. Sadly, even the mechanic of throwing things became less and less apart of the game as the physics continued to behave much like the belligerent protagonist. I left the ability to throw the ball in there, but in most play tests told people to simply walk up and "hand" the object to the player. The character models, which I hand a lot of fun creating, also seemed to lend themselves to a strange and hyper colored reality.  
+It was pointed out that the movement was particularly strange, as the movements were constrained by the x and z values rather than changing with the player's perspective. I changed it so that the player could rotate and move, with the mouse helping the player look up and down. This was the most ideal solution I could come with, but problems still came when the player moved looked around too much with the mouse and had to recenter themselves, or else what the player saw and how they moved became completely disjointed. 
+I playtested it with my fourteen year old brother, mostly because this is so far removed from the world of triple A first shooters and sports games he so holds near and dear. He geeked at the over dramatic music, and was the one who first suggested that using a timer and having the player beat the clock might be the best way to solve my physics issue (I no longer had the time to test out the physics). He and my mother both liked the visuals, but agreed that the movements were a bit weird. They also both agreed that the idea was "cute." 
