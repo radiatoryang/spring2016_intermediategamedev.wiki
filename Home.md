@@ -25,6 +25,10 @@ add links to WebGL proc gen tech demos + GitHub repos below
 Olivia
 - https://livicole.itch.io/procgentest
 
+> Calvin
+
+> https://vocalsin.itch.io/procedural-generation-project?secret=9dPlcF60McqkkmzAf1hMcvcOcAY
+> https://github.com/CalvinSoHK/ProcGenProject
 
 ***
 
