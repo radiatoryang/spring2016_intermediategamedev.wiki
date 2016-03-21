@@ -27,8 +27,8 @@ Olivia
 
 > Calvin
 
-> https://vocalsin.itch.io/procedural-generation-project?secret=9dPlcF60McqkkmzAf1hMcvcOcAY
-> https://github.com/CalvinSoHK/ProcGenProject
+ https://vocalsin.itch.io/procedural-generation-project?secret=9dPlcF60McqkkmzAf1hMcvcOcAY
+ https://github.com/CalvinSoHK/ProcGenProject
 
 ***
 
