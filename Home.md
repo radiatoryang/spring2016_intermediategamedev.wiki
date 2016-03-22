@@ -29,6 +29,9 @@ Olivia
  - https://vocalsin.itch.io/procedural-generation-project?secret=9dPlcF60McqkkmzAf1hMcvcOcAY
  - https://github.com/CalvinSoHK/ProcGenProject
 
+Elijah
+- https://eveningcicada.itch.io/traintrack-gen
+- https://github.com/eveningcicada/ProceduralGeneration
 ***
 
 # WEEK 6: FINISH MIDTERM PROJECT
