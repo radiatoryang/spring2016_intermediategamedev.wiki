@@ -41,6 +41,10 @@ Audrey
 - https://avvids.itch.io/spookygen
 - https://github.com/avv236/WK7PROCGEN
 
+Andrew
+- https://twillsky.itch.io/proceduralgenredux?secret=iY3XaBLPzrWDDsrZX2vvq2nFGA
+- https://github.com/cualiand/ProcGenRedux
+
 
 ***
 
