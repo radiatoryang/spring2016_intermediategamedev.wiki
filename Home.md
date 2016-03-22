@@ -58,6 +58,9 @@ Rick
 Erik
 - https://mopster2.itch.io/procedural-map
 
+Joel
+- https://joelforr.itch.io/checkeredgenerator
+
 ***
 
 # WEEK 6: FINISH MIDTERM PROJECT
