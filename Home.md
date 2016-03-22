@@ -36,6 +36,10 @@ Elijah
 Adam
 - https://ayl.itch.io/proc-gen-lab?secret=4FSPAoBqJ5ttgCmpHReRZD5v38E
 - https://github.com/AdamYLiang/procGenDemo
+
+Audrey
+- https://avvids.itch.io/spookygen
+- https://github.com/avv236/WK7PROCGEN
 ***
 
 # WEEK 6: FINISH MIDTERM PROJECT
