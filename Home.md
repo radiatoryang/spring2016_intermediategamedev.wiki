@@ -55,6 +55,9 @@ Mike
 Rick
 - https://wai_wha.itch.io/lines
 
+Erik
+- https://mopster2.itch.io/procedural-map
+
 ***
 
 # WEEK 6: FINISH MIDTERM PROJECT
