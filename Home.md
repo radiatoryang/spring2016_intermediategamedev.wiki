@@ -61,6 +61,10 @@ Erik
 Joel
 - https://joelforr.itch.io/checkeredgenerator
 
+Bria
+-https://b1995s.itch.io/procgen?secret=Hdu2ZkrCsLU27BvNyWMZU5lw 
+-https://github.com/bs2610/ProcGen.git
+
 ***
 
 # WEEK 6: FINISH MIDTERM PROJECT
