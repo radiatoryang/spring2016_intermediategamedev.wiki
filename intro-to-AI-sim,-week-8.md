@@ -29,10 +29,10 @@ if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front
 
 # prototype - AI senses
 
-Make two copies of the Sphere you prototyped... we are using it as a base for 2 different prefabs:
+1) Make two copies of the Sphere you prototyped... we are using it as a base for 2 different prefabs:
 "Cat" and "Mouse"... Give the Cat a "Cat" tag, and give Mouse a "Mouse" tag.
 
-Then translate this pseudocode into C#, prototype, and test.
+2) Then translate this pseudocode into C#, prototype, and test.
 * TIP: To calculate the angle between two directions, use Vector3.Angle() ... look it up
 
 The MOUSE should have a "Movement.cs" script AND a "Mouse.cs" script on it!
