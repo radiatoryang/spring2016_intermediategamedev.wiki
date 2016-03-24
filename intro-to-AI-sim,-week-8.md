@@ -5,47 +5,42 @@ Make an "AI simulation" tech demo, consisting of a Cat and a Mouse.
 * If the Cat sees the Mouse, it will run toward the Mouse.
 * If the Cat catches the Mouse, destroy the Mouse object.
 
-# prototype - basic movement
+# prepare the scene
+
+1. Make a simple maze using Unity cubes.
+2. Make a Sphere, name it "Cat" with a tag of "Cat", add a Rigidbody and Freeze Constraints on all XYZ Rotations; set rigidbody's Collision Detection to "Continuous Dynamic"
+3. Make a Cube, name it "Mouse" with a tag of "Mouse", add a Rigidbody and configure it the same way
+
+***
+
+# prototype basic movement
 
 Both the Cat and the Mouse will use the same basic movement script. Translate this pseudocode into C#:
 
 <pre>
-Movement.cs script:
-
+// Movement.cs script:
 FIXED UPDATE:
 set rigidbody velocity equal to [current forward direction] * 10f + Physics.gravity
 declare a var of type Ray, called "moveRay" that starts from [current position] and goes [current forward direction]
-if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front of us...)
+// a spherecast is like a thick raycast... google it!
+if Physics.Spherecast with moveRay of radius 1 for distance 3 is TRUE... (if there is an obstacle in front of us...)
      then randomly turn 90 degrees left or right (around Y axis)
 </pre>
-
-* Put the script on a SPHERE with a Rigidbody.
-* Configure Rigidbody constraints (FREEZE X/Y/Z ROTATIONS!). Set rigidbody's Collision Detection to "Continuous Dynamic". Test with this script.
-* Make a Physics Material with very low friction values, and set friction combine to "minimum", then assign the physics material to the sphere collider. This will help prevent it from getting stuck on walls.
-* Make a simple maze using Unity cubes.
-* If you are having a lot of problems with Spheres getting stuck on walls, and it's bothering you a lot, then try using Spherecast instead, which is like a "thick Raycast"... use Physics.Spherecast( Ray ray, float radius, float distance ) instead of Physics.Raycast()
 
 ***
 
 # prototype - AI senses
 
-1) Make two copies of the Sphere you prototyped... we are using it as a base for 2 different prefabs:
-"Cat" and "Mouse"... Give the Cat a "Cat" tag, and give Mouse a "Mouse" tag.
-
-2) Then translate this pseudocode into C#, prototype, and test.
-* TIP: To calculate the angle between two directions, use Vector3.Angle() ... look it up
-
-The MOUSE should have a "Movement.cs" script AND a "Mouse.cs" script on it!
-* On your Mouse GameObject, MAKE SURE MOUSE.CS IS BELOW MOVEMENT.CS !!! (in Unity inspector, click on Mouse.cs gear icon, and click Move Down)
-* ALSO, make sure you assign the Mouse.cs "cat" variable in the Unity inspector
+both Cat and Mouse will have a basic Movement.cs script (above), but the Cat will have a Cat.cs and the Mouse will have a Mouse.cs... these scripts should go AFTER Movement.cs (to adjust order in the Inspector, click on the gear menu for the component, select Move Up or Move Down)
 
 <pre>
 Mouse.cs script:
 
-declare a public variable, of type Transform, called "cat"
+declare a public variable, of type Transform, called "cat" (and assign this in the Inspector)
 
 FIXED UPDATE:
 declare a var of type Vector3, called "directionToCat", set to a vector that goes from [current position] to [cat's current position]
+// to determine angle between two directions, google "Vector3.Angle"
 if the angle between [current forward direction] vs. [directionToCat] is less than 180 degrees, then...
 	declare a var of type Ray, called "mouseRay" that starts from [current position] and goes along [directionToCat]
 	declare a var of type RaycastHit, called "mouseRayHitInfo"
@@ -54,18 +49,17 @@ if the angle between [current forward direction] vs. [directionToCat] is less th
 			add force on rigidbody, along [-directionToCat.normalized * 1000f] (run away!)
 </pre>
 
-The CAT should have a "Movement.cs" script AND a "Cat.cs" script on it!
-
 <pre>
 Cat.cs script:
 
-declare a public variable, of type Transform, called "mouse"
+declare a public variable, of type Transform, called "mouse" (and assign this in the Inspector)
 
 FIXED UPDATE:
 if mouse is equal to NULL
        then: return (note: "return;" will end the function early)
 
 declare a var of type Vector3, called "directionToMouse", set to a vector that goes from [current position] to [mouse's current position]
+// to determine angle between two directions, google "Vector3.Angle"
 if the angle between [current forward direction] vs. [directionToMouse] is less than 90 degrees, then...
 	declare a var of type Ray, called "catRay" that starts from [current position] and goes along [directionToMouse]
 	declare a var of type RaycastHit, called "catRayHitInfo"
@@ -78,21 +72,27 @@ if the angle between [current forward direction] vs. [directionToMouse] is less 
 </pre>
 
 Configure, test, and tune in Unity. Make sure they're working.
+
 You might have to make the maze simpler or more complex for your tests.
 
 ***
 
 # tune it
-- give the Mouse and Cat different basic movement speeds, but keep them using the same Movement.cs script! DO NOT make copies like "MouseMovement.cs" etc. that is exactly the opposite of what we're trying to learn to do... (HINT: public variables?...)
+- give the Mouse and Cat different basic movement speeds, but DO NOT make copies like "MouseMovement.cs" (HINT: public variables?...)
 - tune the Cat and Mouse vision cones... what variable controls how widely they can see? which values feel good to you?
 - give the Cat and/or Mouse an additional distance check, so that they only react if their line-of-sight raycast distance was within __ units
 		
 ***
 		
-# personalize it / art pass it
+# usability pass
+- let us press [R] to restart the simulation, add UI Text label to tell user they can press [R]
 - move the Main Camera into a top-down view so we can get a good view of the action
+- change some default Unity colors, make sure cat and mouse are different colors
+
+***
+
+# art pass
 - in Maya, model and paint a "CAT" and a "MOUSE"... be creative!!!! for example, the CAT can be a DONALD TRUMP and the MOUSE can be TRUMP'S DAD'S MONEY, etc. (TIP: parent your Maya model to your Cat or Mouse object, then just hide the Sphere Mesh Renderer!)
-- add a Restart button with a UI Button element, that the player can click to restart the whole thing (if you need to refresh how to use UI Buttons, see https://www.youtube.com/watch?v=J5ZNuM6K27E ) ... REMEMBER that Unity Editor is crashing when you Destroy the mouse and it will PAUSE on error, if you want to disable this go to the Console tab and click "ERROR PAUSE" to disable it.
 - add a cat sound for when it sees the mouse (find on FreeSound.org, generate with BFXR, or record on your own mic with Audacity) ... if it's not a cat, this doesn't not have to be a literal cat sound, etc.
 - add a mouse sound for when it sees the cat
 - add a sound for when the cat catches the mouse
