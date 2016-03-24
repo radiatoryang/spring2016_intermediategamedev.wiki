@@ -12,6 +12,20 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 8/9: MAKE A SIMPLE "AI SIMULATION" TECH DEMO
+
+## journal: The Nebraska Problem https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-08:-the-Nebraska-Problem
+
+## lab: AI simulation https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/intro-to-AI-sim,-week-8
+
+***
+add links to WebGL players and GitHub repos below
+***
+
+    
+      
+     
+
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
 
 ## deliverable due March 15, TURN IN MIDTERMS HERE https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-07:-midterm-deliverables
