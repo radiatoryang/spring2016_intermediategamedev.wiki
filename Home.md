@@ -18,13 +18,16 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ## lab: AI simulation https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/intro-to-AI-sim,-week-8
 
+### lab example from previous semester: https://q_dork.itch.io/the-banana-killer
+
 ***
 add links to WebGL players and GitHub repos below
 ***
 
-    
-      
      
+       
+     
+***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
 
