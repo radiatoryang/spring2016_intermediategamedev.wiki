@@ -24,7 +24,9 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to WebGL players and GitHub repos below
 ***
 
-     
+Olivia:
+- https://github.com/livicole/AIsimulation.git
+- https://livicole.itch.io/ai-simulation     
        
      
 ***
