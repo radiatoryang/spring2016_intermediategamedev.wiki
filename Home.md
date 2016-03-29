@@ -36,6 +36,10 @@ Calvin:
 - https://vocalsin.itch.io/ufo-chase?secret=inwsg8AxIo1L9SP5yrQVUVBIgI
 - https://github.com/CalvinSoHK/CatAndMouse
 
+Adam:
+- https://ayl.itch.io/the-greatest-rpg-ever?secret=SJzQyu8fqziJy3UBfppG66PApM
+- https://github.com/AdamYLiang/AIMazeSimulation
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
