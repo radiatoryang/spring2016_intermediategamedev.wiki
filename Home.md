@@ -47,6 +47,10 @@ Bria:
 - https://github.com/mopster2/GameDEV
 - https://mopster2.itch.io/kill-the-aphid-simulator
 
+Noah
+- https://github.com/nsalaway/CatAndMouse
+- https://nsalaway.itch.io/cat-and-mouse?secret=DO61xe1Rh8czAhEfAHl1sftMwrA
+
 Mike:
 - https://mp3997.itch.io/cat-vs-mouse
 - https://github.com/michael21115/Spring2016_IntermediateGameDev_CatAndMouse
