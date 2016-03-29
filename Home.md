@@ -47,6 +47,10 @@ Bria:
 - https://github.com/mopster2/GameDEV
 - https://mopster2.itch.io/kill-the-aphid-simulator
 
+Mike:
+- https://mp3997.itch.io/cat-vs-mouse
+- https://github.com/michael21115/Spring2016_IntermediateGameDev_CatAndMouse
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
