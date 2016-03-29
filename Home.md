@@ -27,7 +27,10 @@ add links to WebGL players and GitHub repos below
 Olivia:
 - https://github.com/livicole/AIsimulation.git
 - https://livicole.itch.io/ai-simulation     
-       
+
+Elijah:
+- https://eveningcicada.itch.io/big-hero-ai
+- https://github.com/eveningcicada/RayCasting
      
 ***
 
