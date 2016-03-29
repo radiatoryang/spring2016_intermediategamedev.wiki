@@ -65,6 +65,10 @@ Audrey (um but it's broken sorry...):
 - https://avvids.itch.io/ai-simulation
 - https://github.com/avv236/AISIMULATIONHW
 
+Andrew
+-https://twillsky.itch.io/raycasting-redux?secret=5JJQ0hnetQXkwd7Kody9gMaT7Q
+-https://github.com/cualiand/RaycastingRedux
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
