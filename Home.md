@@ -32,6 +32,10 @@ Elijah:
 - https://eveningcicada.itch.io/big-hero-ai
 - https://github.com/eveningcicada/RayCasting
      
+Calvin: 
+- https://vocalsin.itch.io/ufo-chase?secret=inwsg8AxIo1L9SP5yrQVUVBIgI
+- https://github.com/CalvinSoHK/CatAndMouse
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
