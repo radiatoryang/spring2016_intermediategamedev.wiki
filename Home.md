@@ -44,6 +44,7 @@ Bria:
 - https://github.com/bs2610/Maze-Repos.git
 - https://b1995s.itch.io/maze?secret=tOXdiyHxE7hWa9gdV6GEEePo5WQ
 
+Erik:
 - https://github.com/mopster2/GameDEV
 - https://mopster2.itch.io/kill-the-aphid-simulator
 
