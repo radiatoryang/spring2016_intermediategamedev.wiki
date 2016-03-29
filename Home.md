@@ -61,6 +61,7 @@ Rick:
 
 Joel:
 - https://joelforr.itch.io/spirit-eater-ai
+- https://github.com/Joelforr/GameDev_Spring2016/tree/master/GameDev_Assignment08_Maze
 
 Audrey (um but it's broken sorry...):
 - https://avvids.itch.io/ai-simulation
