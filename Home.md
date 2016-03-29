@@ -58,6 +58,9 @@ Mike:
 Rick:
 - https://wai_wha.itch.io/copsnrobbers
 
+Joel:
+- https://joelforr.itch.io/spirit-eater-ai
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
