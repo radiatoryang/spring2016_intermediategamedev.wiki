@@ -61,6 +61,10 @@ Rick:
 Joel:
 - https://joelforr.itch.io/spirit-eater-ai
 
+Audrey (um but it's broken sorry...):
+- https://avvids.itch.io/ai-simulation
+- https://github.com/avv236/AISIMULATIONHW
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
