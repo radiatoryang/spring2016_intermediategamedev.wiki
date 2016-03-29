@@ -51,6 +51,9 @@ Mike:
 - https://mp3997.itch.io/cat-vs-mouse
 - https://github.com/michael21115/Spring2016_IntermediateGameDev_CatAndMouse
 
+Rick:
+- https://wai_wha.itch.io/copsnrobbers
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
