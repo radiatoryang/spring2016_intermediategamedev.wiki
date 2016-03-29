@@ -40,6 +40,10 @@ Adam:
 - https://ayl.itch.io/the-greatest-rpg-ever?secret=SJzQyu8fqziJy3UBfppG66PApM
 - https://github.com/AdamYLiang/AIMazeSimulation
 
+Bria:
+- https://github.com/bs2610/Maze-Repos.git
+- https://b1995s.itch.io/maze?secret=tOXdiyHxE7hWa9gdV6GEEePo5WQ
+
 ***
 
 # WEEK 7: MIDTERM DELIVERABLE, DO THE PROC GEN TECH DEMO LAB
