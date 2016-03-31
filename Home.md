@@ -12,6 +12,34 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 10
+
+## journal: research your assigned game, report back on it [journal link]
+
+## develop: PROCEDURAL CAT/MOUSE (basically, combine the last 2 weeks projects)
+
+- let us left-click to instantiate a cat at cursor position, right-click to instantiate a rat
+- any cat should detect any mouse, any mouse should detect any cat
+- procedurally generate some or all of the maze layout (how? you could randomly instantiate walls; you could make a "WallMaker", etc. )
+
+### suggested workflow:
+
+1) make sure you finished last week's cat/mouse project... if you had problems, take my code on GitHub and use that
+2) try to do the cat / rat upgrades first, which will be the hardest part of this
+- make a "GameManager" script, have it keep "public static" lists of cats and rats
+- change the Cat.cs to check every mouse in the GameManager's list of mouses (hint: use for() to check through the list of mice)
+- change the Mouse.cs to check every cat in the GameManager's list of cats (hint: add an "OnDestroy" function that will remove the mouse from the list of mice http://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDestroy.html)
+- add cursor-based raycasting to the GameManager... left-click should instantiate a cat AND add cat to the list of cats, etc.
+3) build a big empty room with 4 walls; re-purpose the "FloorMaker" script from before into a "WallMaker" script, tune it for shorter runs, etc.
+
+***
+add links to procedural cat/mouse WebGL sims
+***
+
+   
+    
+       
+
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
 ## journal: The Nebraska Problem https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-08:-the-Nebraska-Problem
