@@ -25,7 +25,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ### suggested workflow:
 
-1) make sure you finished last week's cat/mouse project... if you had problems, (take my Cat.cs / Mouse.cs / Movement.cs scripts and use them as a base)[https://gist.github.com/radiatoryang/b01637f7efbc5e2871a218fc13b68896]
+1) make sure you finished last week's cat/mouse project... if you had problems, [take my Cat.cs / Mouse.cs / Movement.cs scripts and use them as a base](https://gist.github.com/radiatoryang/b01637f7efbc5e2871a218fc13b68896)
 
 2) try to do the cat / rat upgrades first, which will be the hardest part of this
 
