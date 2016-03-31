@@ -12,7 +12,7 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
-# WEEK 10
+# WEEK 10, due April 5
 
 ## journal: research your assigned game, report back on it [journal link]
 
