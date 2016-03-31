@@ -14,7 +14,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # WEEK 10, due April 5
 
-## journal: research your assigned game, report back on it [journal link]
+## journal: research your assigned game, report back on it https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-10:-finals-project,-play-research
 
 ## develop: PROCEDURAL CAT/MOUSE (basically, combine the last 2 weeks projects)
 
