@@ -25,7 +25,9 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ### suggested workflow:
 
 1) make sure you finished last week's cat/mouse project... if you had problems, take my code on GitHub and use that
+
 2) try to do the cat / rat upgrades first, which will be the hardest part of this
+
 - make a "GameManager" script, have it keep "public static" lists of cats and rats
 - change the Cat.cs to check every mouse in the GameManager's list of mouses (hint: use for() to check through the list of mice)
 - change the Mouse.cs to check every cat in the GameManager's list of cats (hint: add an "OnDestroy" function that will remove the mouse from the list of mice http://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDestroy.html)
