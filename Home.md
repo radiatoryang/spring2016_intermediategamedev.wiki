@@ -18,6 +18,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ## develop: PROCEDURAL CAT/MOUSE (basically, combine the last 2 weeks projects)
 
+- EXAMPLE: https://q_dork.itch.io/evil-bananas-part-2
 - let us left-click to instantiate a cat at cursor position, right-click to instantiate a rat
 - any cat should detect any mouse, any mouse should detect any cat
 - procedurally generate some or all of the maze layout (how? you could randomly instantiate walls; you could make a "WallMaker", etc. )
