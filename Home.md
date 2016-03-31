@@ -63,7 +63,7 @@ Joel:
 - https://joelforr.itch.io/spirit-eater-ai
 - https://github.com/Joelforr/GameDev_Spring2016/tree/master/GameDev_Assignment08_Maze
 
-Audrey (um but it's broken sorry...):
+Audrey:
 - https://avvids.itch.io/ai-simulation
 - https://github.com/avv236/AISIMULATIONHW
 
