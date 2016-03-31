@@ -12,18 +12,18 @@
 
 ***
 
-Noah: research "PewPewPewPewPewPewPewPewPew"
-Olivia: research "Choice Chamber"
-Erik: research "Super Tapfighter"
-Bria: research "Panoramical"
-Calvin: research "Hot Date"
-Andrew: research "Elbow Room" (by "Deep Dark Hole")
-Elijah: research "Sonic Dreams"
-Rick: research "Become a Great Artist in Just 10 Seconds"
-Joel: research "Realistic Kissing Simulator"
-Mike: research "Spaceteam"
-Adam: research "Spy Party"
-Audrey: research "Keep Talking And Nobody Explodes"
+- Noah: research "PewPewPewPewPewPewPewPewPew"
+- Olivia: research "Choice Chamber"
+- Erik: research "Super Tapfighter"
+- Bria: research "Panoramical"
+- Calvin: research "Hot Date"
+- Andrew: research "Elbow Room" (by "Deep Dark Hole")
+- Elijah: research "Sonic Dreams"
+- Rick: research "Become a Great Artist in Just 10 Seconds"
+- Joel: research "Realistic Kissing Simulator"
+- Mike: research "Spaceteam"
+- Adam: research "Spy Party"
+- Audrey: research "Keep Talking And Nobody Explodes"
 
 ***
 add 100-150 word reports below (+ DON'T FORGET A LINK TO VIDEO OR SCREENSHOT)
