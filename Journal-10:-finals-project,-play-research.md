@@ -4,7 +4,11 @@
 
 ### your report should:
 
-5. is it good to present in public? fun to watch? why or why not?
+link to a YouTube video or screenshot of the game (don't embed)
+how the game generally works? controls?
+are there any procedural aspects to it? do you imagine it was easy or hard to code?
+typical player reactions or strategy?
+is it good to present in public? fun to watch? why or why not?
 
 ***
 
