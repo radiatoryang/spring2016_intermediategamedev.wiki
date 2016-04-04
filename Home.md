@@ -44,6 +44,10 @@ add links to procedural cat/mouse WebGL sims
 - Noah
 https://nsalaway.itch.io/cat-and-mouse?secret=DO61xe1Rh8czAhEfAHl1sftMwrA
 https://github.com/nsalaway/CatAndMouse
+
+- Calvin
+- https://vocalsin.itch.io/procedural-cat-and-mouse-maze
+- https://github.com/CalvinSoHK/ProcCatMouse
     
        
 
