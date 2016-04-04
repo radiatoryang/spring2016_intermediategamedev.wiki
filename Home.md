@@ -41,7 +41,9 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to procedural cat/mouse WebGL sims
 ***
 
-   
+- Noah
+https://nsalaway.itch.io/cat-and-mouse?secret=DO61xe1Rh8czAhEfAHl1sftMwrA
+https://github.com/nsalaway/CatAndMouse
     
        
 
