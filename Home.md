@@ -12,6 +12,30 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+## FINAL PROJECT:
+- make a game in a group
+- procedural, interesting to watch, "public"
+- can be singleplayer, multiplayer, asymmetrical, partly analog, whatever
+
+### in addition, the following things are banned: 
+- BANNED: Unity Terrain Tool, any code from Unity Standard Asset packages
+- BANNED: OKGo, licensed IPs, zombies, sci-fi, fantasy, comic books, military
+
+### TUESDAY DISCUSSION:
+1) exchange e-mail addresses, make a Slack channel for your group
+2) what kind of games are you interested in making?
+
+- do NOT do anything in Unity until Thursday, when we setup your group repo
+- in general, just chill a bit and talk / think it through first
+
+<pre>
+TEAM AJAR			TEAM BONE			TEAM MACE
+Adam				Bria				Michael
+Joel				Olivia				Andrew
+Audrey				Noah				Calvin
+Rick				Erik				Elijah
+</pre>
+
 # WEEK 10, due April 5
 
 ## journal: research your assigned game, report back on it https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-10:-finals-project,-play-research
