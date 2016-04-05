@@ -73,6 +73,10 @@ Andrew
 - https://twillsky.itch.io/mouseandcheesesim?secret=h4lKprt94288Kmk213dXUb11lo
 - https://github.com/cualiand/RaycastingRedux
 
+Bria 
+- https://b1995s.itch.io/xxxmaze?secret=H8Vt8NVbzc3Fs5hdvNX7cqPOME
+- https://github.com/bs2610/Maze.git
+
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
 ## journal: The Nebraska Problem https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-08:-the-Nebraska-Problem
