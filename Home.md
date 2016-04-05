@@ -61,6 +61,10 @@ Mike
 - https://mp3997.itch.io/zombie-outbreak
 - https://github.com/michael21115/Spring2016_IntermediateGameDev_ZombieProcGen
 
+Erik
+- https://github.com/mopster2/InterDev-ProceduralCatMouse
+- 
+
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
 ## journal: The Nebraska Problem https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-08:-the-Nebraska-Problem
