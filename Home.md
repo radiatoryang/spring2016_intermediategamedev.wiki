@@ -53,7 +53,9 @@ Audrey
 - https://avvids.itch.io/procedural
 - https://github.com/avv236/AISIMULATIONHW/tree/master/AISIMULATIONHW
     
-       
+Elijah
+- https://eveningcicada.itch.io/proccatmouse
+- https://github.com/eveningcicada/ProcCatMouse
 
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
