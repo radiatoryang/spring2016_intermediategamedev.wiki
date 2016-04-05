@@ -46,7 +46,7 @@ https://nsalaway.itch.io/cat-and-mouse?secret=DO61xe1Rh8czAhEfAHl1sftMwrA
 https://github.com/nsalaway/CatAndMouse
 
 - Calvin
-- https://vocalsin.itch.io/procedural-cat-and-mouse-maze
+- https://vocalsin.itch.io/procedural-cat-and-mouse-maze?secret=TwKqUpsToOYwRnitfb8zI2y1pUc
 - https://github.com/CalvinSoHK/ProcCatMouse
 
 Audrey
