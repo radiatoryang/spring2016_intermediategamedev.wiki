@@ -77,7 +77,7 @@ Bria
 - https://b1995s.itch.io/xxxmaze?secret=H8Vt8NVbzc3Fs5hdvNX7cqPOME
 - https://github.com/bs2610/Maze.git
 
-Olivia
+Olivia (buggy as $*!#)
 - https://livicole.itch.io/ai-mazegen?secret=GfrOJfdKyzUpdtQwqGczSvKJVs
 - https://github.com/livicole/AIMazeGen.git
 
