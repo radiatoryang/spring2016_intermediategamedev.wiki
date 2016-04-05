@@ -77,6 +77,10 @@ Bria
 - https://b1995s.itch.io/xxxmaze?secret=H8Vt8NVbzc3Fs5hdvNX7cqPOME
 - https://github.com/bs2610/Maze.git
 
+Olivia
+- https://livicole.itch.io/ai-mazegen?secret=GfrOJfdKyzUpdtQwqGczSvKJVs
+- https://github.com/livicole/AIMazeGen.git
+
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
 ## journal: The Nebraska Problem https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-08:-the-Nebraska-Problem
