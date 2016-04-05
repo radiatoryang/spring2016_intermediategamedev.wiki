@@ -65,6 +65,10 @@ Erik
 - https://github.com/mopster2/InterDev-ProceduralCatMouse
 - https://mopster2.itch.io/ai-rat-chase
 
+Adam
+- https://ayl.itch.io/tgrpge-interactive-edition?secret=U4wbcpff2fJZYUj8RvwMEpiNQ1s
+- https://github.com/AdamYLiang/rpgmazeprocgen
+
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
 ## journal: The Nebraska Problem https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-08:-the-Nebraska-Problem
