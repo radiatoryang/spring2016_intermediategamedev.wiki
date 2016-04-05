@@ -69,6 +69,10 @@ Adam
 - https://ayl.itch.io/tgrpge-interactive-edition?secret=U4wbcpff2fJZYUj8RvwMEpiNQ1s
 - https://github.com/AdamYLiang/rpgmazeprocgen
 
+Andrew
+- https://twillsky.itch.io/mouseandcheesesim?secret=h4lKprt94288Kmk213dXUb11lo
+- https://github.com/cualiand/RaycastingRedux
+
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
 ## journal: The Nebraska Problem https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-08:-the-Nebraska-Problem
