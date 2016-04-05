@@ -63,7 +63,7 @@ Mike
 
 Erik
 - https://github.com/mopster2/InterDev-ProceduralCatMouse
-- 
+- https://mopster2.itch.io/ai-rat-chase
 
 # WEEK 8/9: "AI SIMULATION" TECH DEMO, due Mar 29
 
