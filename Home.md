@@ -12,6 +12,17 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 11, due 4/12:
+
+### JOURNAL 11: "What Do Prototypes Prototype" https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-11:-What-do-prototypes-prototype%3F
+
+### DEVELOP: individually, each of your develops a particular system prototype for your game
+- do NOT do Maya work unless you got approval from Robert
+- commit and push your progress to your group's github (and submit a pull request to merge it into master, if you're feeling confident)
+- be ready to show your progress on Tuesday
+
+***
+
 ## FINAL PROJECT:
 - make a game in a group
 - procedural, interesting to watch, "public"
