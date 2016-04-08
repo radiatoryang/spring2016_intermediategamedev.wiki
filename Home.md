@@ -17,6 +17,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ### JOURNAL 11: "What Do Prototypes Prototype" https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-11:-What-do-prototypes-prototype%3F
 
+### REMEMBER: work in separate scene files!!!
+
 ### DEVELOP: individually, each group member develops a separate system prototype for your game
 - do NOT do Maya work unless you got approval from Robert
 - commit and push your branch progress to github (and submit a pull request to merge it into master, if you're feeling confident)
