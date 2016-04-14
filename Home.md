@@ -13,6 +13,17 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 12, due 4/19:
+
+### NO CLASS ON THURSDAY 4/21
+
+### JOURNAL 12: Jagged Alliance 2 by Darius Kazemi, p 1-46 https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-12:-Jagged-Alliance-2-by-Darius-Kazemi,-pg-1-46
+
+### DEVELOP: work on your game, begin INTEGRATING your game systems... by WEEK 13, you MUST have your core game loop established
+
+***
+***
+
 # WEEK 11, due 4/12:
 
 ### JOURNAL 11: "What Do Prototypes Prototype" https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-11:-What-do-prototypes-prototype%3F
