@@ -19,7 +19,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ### JOURNAL 12: Jagged Alliance 2 by Darius Kazemi, p 1-46 https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-12:-Jagged-Alliance-2-by-Darius-Kazemi,-pg-1-46
 
-### DEVELOP: work on your game, begin INTEGRATING your game systems... by WEEK 13, you MUST have your core game loop established
+### DEVELOP: work on your game, begin INTEGRATING your game systems... YOU ONLY HAVE 3 MORE WEEKS IN THE SEMESTER!
 
 ***
 ***
