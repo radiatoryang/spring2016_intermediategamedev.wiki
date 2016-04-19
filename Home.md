@@ -10,6 +10,7 @@
 
 4) say if anything is blocking you from doing that
 
+
 FINAL PROJECT REQUIREMENTS (for individuals):
 
 By the end of the semester, everyone must perform and document at least one --
