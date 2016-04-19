@@ -13,6 +13,20 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 13, due 4/26:
+
+### NO CLASS ON THURSDAY 4/21
+
+### READINGS ARE AN IMPORTANT PART OF THIS CLASS. DO THEM.
+
+### JOURNAL 13: JA2 p. 47-82 https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-13:-Jagged-Alliance-2-by-Darius-Kazemi,-p-47-82
+
+### DEVELOP: be ready to playtest an integrated group prototype on Tuesday 4/26
+
+***
+
+***
+
 # WEEK 12, due 4/19:
 
 ### NO CLASS ON THURSDAY 4/21
