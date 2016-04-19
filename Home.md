@@ -10,6 +10,7 @@
 
 4) say if anything is blocking you from doing that
 
+           
 
 FINAL PROJECT REQUIREMENTS (for individuals):
 
