@@ -1,5 +1,25 @@
 ### STUDENTS: DO NOT EDIT THIS PART OF THE PAGE
 
+"DAILY STANDUP"
+
+1) say what you were expected to do
+
+2) say what you actually did
+
+3) say what you are going to do next
+
+4) say if anything is blocking you from doing that
+
+FINAL PROJECT REQUIREMENTS (for individuals):
+
+By the end of the semester, everyone must perform and document at least one --
+
+(a) "asset" task (Maya modeling, sound, etc.)
+
+(b) "code" task (code something in C#)
+
+(c) "design" task (did you tune a number? design a game behavior or system? build a level?)
+
 <!--
 ### JOIN THE CLASS SLACK: https://spring2016-nyugamedev.slack.com
 
