@@ -7,3 +7,6 @@
 ***
 add journal responses below
 ***
+
+- Erik
+- JA’s feel of Canadian-ism comes from the idea of multicultural over melting pot. Each character has a distinct culture and personality separated from each other character. A focus was given to allowing for separation much like the Canadian idea of maintaining unique cultures over having them blend together. Ultimately I agree that most war games are a realistic representation of the fantasy of war and JA sounds just like this, combining the fantasy of mercs with some pen and paper stats and adding a little Mac Gyver creates a movie like experience not a whole heartedly realistic one. With the great increase in graphics, the move to 3d and other big changes that bumped up the look and artistry and fidelity of games it took longer and longer to produce levels animations and backgrounds. Games became simpler to compensate adding less extra content. And larger business began splitting up roles more definitely adding in checks and balances to each position. 
