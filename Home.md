@@ -35,6 +35,22 @@ By the end of the semester, everyone must perform and document at least one --
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 14, due 5/3
+
+### JOURNAL 14:
+
+### LAST DAY OF CLASS IS 5/5
+
+### final deliverables due a week after that (5/12)
+- an itch.io page (with 1 screenshot + 1 paragraph text description + Windows / OSX standalone builds)
+- group documentation (300 words, development story) + individual documentation (asset task, code task, design task)
+
+### be ready to playtest on 5/3
+
+***
+
+***
+
 # WEEK 13, due 4/26:
 
 ### NO CLASS ON THURSDAY 4/21
