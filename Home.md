@@ -37,7 +37,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # WEEK 14, due 5/3
 
-### JOURNAL 14:
+### JOURNAL 14: https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-14:-Jagged-Alliance-2-by-Darius-Kazemi,-rest-of-book
 
 ### LAST DAY OF CLASS IS 5/5
 
