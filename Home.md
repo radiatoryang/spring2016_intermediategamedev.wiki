@@ -24,12 +24,13 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ### final deliverables due 5/12; submit via Slack channel or Slack message
 - an itch.io page (with 1 screenshot + 1 paragraph text description + WebGL or Windows-OSX standalone builds)
 - group documentation (300 words, development story... **WRITE THIS TOGETHER**, it'll take like 15 minutes, do not just delegate this to one person because then it's just 1 person's perspective)
-- individual documentation (one example of each -- asset task, code task, design task -- describe it enough to make it sound like you know what you're talking about)
+- individual documentation (one example of each -- asset task, code task, design task -- describe it enough to make it sound like you know what you're talking about) + opt-in to feedback if you want
 
 ### individual documentation in detail:
 - (a) "asset" task (Maya modeling, sound, etc.)
 - (b) "code" task (code something in C#)
 - (c) "design" task (did you tune a number? design a game behavior or system? build a level?)
+- (d) tell me if you want feedback; if you don't say anything, I will assume no
 
 ***
 
