@@ -10,18 +10,6 @@
 
 4) say if anything is blocking you from doing that
 
-***
-
-FINAL PROJECT REQUIREMENTS (for individuals):
-
-By the end of the semester, everyone must perform and document at least one --
-
-(a) "asset" task (Maya modeling, sound, etc.)
-
-(b) "code" task (code something in C#)
-
-(c) "design" task (did you tune a number? design a game behavior or system? build a level?)
-
 <!--
 ### JOIN THE CLASS SLACK: https://spring2016-nyugamedev.slack.com
 
@@ -41,6 +29,11 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - an itch.io page (with 1 screenshot + 1 paragraph text description + WebGL or Windows-OSX standalone builds)
 - group documentation (300 words, development story... WRITE THIS TOGETHER, it'll take like 15 minutes, do not just delegate this to one person because then it's just 1 person's perspective)
 - individual documentation (one example of each -- asset task, code task, design task -- describe it enough to make it sound like you know what you're talking about)
+
+### individual documentation in detail:
+- (a) "asset" task (Maya modeling, sound, etc.)
+- (b) "code" task (code something in C#)
+- (c) "design" task (did you tune a number? design a game behavior or system? build a level?)
 
 ***
 
