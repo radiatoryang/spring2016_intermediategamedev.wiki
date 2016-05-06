@@ -35,6 +35,15 @@ By the end of the semester, everyone must perform and document at least one --
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# FINAL PROJECT DELIVERABLE
+
+### final deliverables due 5/12; submit via Slack channel or Slack message
+- an itch.io page (with 1 screenshot + 1 paragraph text description + WebGL or Windows-OSX standalone builds)
+- group documentation (300 words, development story... WRITE THIS TOGETHER, it'll take like 15 minutes, do not just delegate this to one person because then it's just 1 person's perspective)
+- individual documentation (one example of each -- asset task, code task, design task -- describe it enough to make it sound like you know what you're talking about)
+
+***
+
 # WEEK 14, due 5/3
 
 ### JOURNAL 14: https://github.com/radiatoryang/spring2016_intermediategamedev/wiki/Journal-14:-Jagged-Alliance-2-by-Darius-Kazemi,-rest-of-book
