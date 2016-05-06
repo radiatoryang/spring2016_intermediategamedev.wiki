@@ -1,14 +1,10 @@
 ### STUDENTS: DO NOT EDIT THIS PART OF THE PAGE
 
 "DAILY STANDUP"
-
-1) say what you were expected to do
-
-2) say what you actually did
-
-3) say what you are going to do next
-
-4) say if anything is blocking you from doing that
+- 1) say what you were expected to do
+- 2) say what you actually did
+- 3) say what you are going to do next
+- 4) say if anything is blocking you from doing that
 
 <!--
 ### JOIN THE CLASS SLACK: https://spring2016-nyugamedev.slack.com
@@ -27,7 +23,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ### final deliverables due 5/12; submit via Slack channel or Slack message
 - an itch.io page (with 1 screenshot + 1 paragraph text description + WebGL or Windows-OSX standalone builds)
-- group documentation (300 words, development story... WRITE THIS TOGETHER, it'll take like 15 minutes, do not just delegate this to one person because then it's just 1 person's perspective)
+- group documentation (300 words, development story... **WRITE THIS TOGETHER**, it'll take like 15 minutes, do not just delegate this to one person because then it's just 1 person's perspective)
 - individual documentation (one example of each -- asset task, code task, design task -- describe it enough to make it sound like you know what you're talking about)
 
 ### individual documentation in detail:
