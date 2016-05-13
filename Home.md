@@ -1,6 +1,6 @@
-## FINAL PROJECTS, SPRING 2016
+## INTERMEDIATE GAME DEV, FINAL PROJECTS, SPRING 2016
 
-Students worked in groups of 4 to build small local multiplayer "public games" within 6 weeks, from initial design and prototyping to finish, in Unity and Autodesk Maya.
+Students worked in groups of 4 to build small local multiplayer "public games" within 6 weeks, from initial design and prototyping to finish, using a combination of Unity, Autodesk Maya, SourceTree, and other tools.
 
 ***
 
