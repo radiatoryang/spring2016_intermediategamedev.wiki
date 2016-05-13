@@ -21,3 +21,13 @@ by Adam Liang, Audrey Vidamo, Joel Forrester, Richard Gillis
 a 2 player asymmetrical-info timed puzzle game, kind of like Keep Talking And Nobody Explodes
 
 by Bria Smith, Olivia Mignone, Noah Salaway & Erik Miller
+
+
+***
+
+![](https://img.itch.io/aW1hZ2UvNjcwOTMvMzA0NjExLmpwZw==/original/uLNthz.jpg)
+
+# [Frathouse Football](https://twillsky.itch.io/frathouse-football-tentative)
+
+a hectic 4 player free-for-all to find a keg in a spooky frathouse
+
